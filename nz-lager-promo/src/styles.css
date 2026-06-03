@@ -1,0 +1,179 @@
+/* 1. Глобальные настройки */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+    /* Градиент от темно-синего к еще более темному */
+    background: linear-gradient(135deg, #0f172a 0%, #020617 100%);
+    color: #e2e8f0; 
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    min-height: 100vh; /* Чтобы фон растянулся на весь экран */
+}
+
+/* 2. Навигация */
+.navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 20px 40px; 
+    background-color: #1e293b; 
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+}
+.nav-links { display: flex; gap: 30px; list-style: none; }
+.nav-links a { color: #f8fafc; text-decoration: none; font-weight: bold; transition: 0.3s; }
+.nav-links a:hover { color: #38bdf8; }
+
+/* 3. Контейнер и контент */
+.app-container { max-width: 900px; margin: 0 auto; }
+.page { padding: 60px 20px; text-align: center; }
+h1 { font-size: 3rem; margin-bottom: 20px; color: #fff; }
+
+/* 4. Формы (аккуратный вид) */
+.custom-form { 
+    display: flex; flex-direction: column; gap: 20px; 
+    max-width: 450px; margin: 0 auto; 
+    background-color: #1e293b; 
+    padding: 40px; 
+    border-radius: 16px; /* Скругление углов делает сайт дружелюбнее */
+    border: 1px solid #334155;
+}
+.custom-form label { display: flex; flex-direction: column; text-align: left; gap: 5px; }
+.custom-form input, .custom-form textarea { 
+    padding: 12px; border-radius: 8px; border: 1px solid #475569; 
+    background-color: #0f172a; color: white;
+}
+
+/* 5. Кнопки с анимацией */
+.btn { 
+    background-color: #38bdf8; color: #0f172a; 
+    border: none; padding: 15px; border-radius: 8px; 
+    font-weight: bold; cursor: pointer; transition: 0.3s transform; 
+}
+.btn:hover { transform: scale(1.05); background-color: #0ea5e9; }
+
+/* 6. Картинка */
+.hero-image {
+    width: 100%; max-width: 400px;
+    border-radius: 20px;
+    margin: 30px auto;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.3);
+    display: block;
+}
+.footer {
+    text-align: center;
+    padding: 40px;
+    background-color: #1e293b;
+    margin-top: 50px;
+    border-top: 1px solid #334155;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+.footer-links {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+}
+.footer-links a:hover {
+    color: #38bdf8;
+}
+
+.section { 
+    padding: 60px 20px; 
+    border-bottom: 1px solid #334155; 
+}
+.hero { text-align: center; }
+.features-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px; 
+    margin-top: 30px; 
+}
+.card { 
+    background: #1e293b; 
+    padding: 30px; 
+    border-radius: 16px; 
+    transition: 0.3s;
+    
+    /* Добавляем магию центрирования */
+    display: flex;            /* Включаем гибкую верстку */
+    flex-direction: column;   /* Располагаем элементы друг под другом */
+    align-items: center;      /* Центрируем по горизонтали */
+    text-align: center;       /* Центрируем текст внутри */
+}
+
+.card:hover { transform: translateY(-10px); }
+.cta { 
+    text-align: center;      /* Центрирует текст и кнопку */
+    padding: 60px 20px; 
+    background: rgba(56, 189, 248, 0.1); /* Легкий голубоватый оттенок фона */
+    border: 1px solid rgba(56, 189, 248, 0.2); /* Тонкая рамка */
+    border-radius: 20px;     /* Скругленные углы */
+    margin: 50px auto;       /* Отступы сверху/снизу и авто-центрирование блока */
+    max-width: 600px;        /* Ограничиваем ширину, чтобы не растягивалось на весь экран */
+}
+
+/* Добавляем отступ для кнопки внутри cta, чтобы она не прилипала к тексту */
+.cta h2 { margin-bottom: 20px; }
+/* Логотипы партнеров */
+.logo-container { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 40px; 
+    margin-top: 20px; 
+}
+.logo-container img { 
+    height: 80px; /* Фиксируем высоту */
+    filter: grayscale(0.2); /* Легкий эффект */
+    transition: 0.3s;
+}
+.logo-container img:hover { filter: grayscale(0); transform: scale(1.1); }
+.plus { font-size: 2rem; color: #38bdf8; }
+
+/* Стили для иконки (пивной кружки) */
+.feature-icon { 
+    width: 80px;             /* Увеличили размер: было 40px, стало 80px */
+    height: auto;            /* Чтобы картинка не сплющилась */
+    margin-bottom: 20px;     /* Создаем "воздух" между иконкой и текстом */
+    display: block;          /* Чтобы margin работал правильно */
+}
+.untappd-promo { text-align: center; background: #1e293b; padding: 40px; }
+.untappd-badge { 
+    display: flex; justify-content: center; align-items: center; 
+    gap: 20px; margin-top: 20px;
+}
+.rating-score { 
+    font-size: 3rem; font-weight: bold; color: #38bdf8; 
+}
+.btn-small { 
+    padding: 10px 20px; background: #38bdf8; color: #0f172a; 
+    text-decoration: none; border-radius: 8px; font-weight: bold; 
+}
+/* Правильно стилизуем секцию через класс .untappd-promo */
+section.untappd-promo {
+    background: rgba(56, 189, 248, 0.05); /* Полупрозрачный голубой фон */
+    border: 3px dashed #38bdf8;         /* Пунктирная рамка */
+    border-radius: 20px;                /* Скругленные углы */
+    margin: 60px auto;                  /* Центрируем блок на странице */
+    max-width: 800px;                   /* Ограничиваем ширину */
+    padding: 60px 40px;                 /* Внутренние отступы */
+    text-align: center;                 /* Выравнивание по центру */
+}
+
+/* Стили для заголовка внутри этой секции */
+section.untappd-promo h2 {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Стили для текста внутри этой секции */
+section.untappd-promo p {
+    font-size: 1.2rem;
+    margin-bottom: 35px;
+    color: #e2e8f0;
+}
